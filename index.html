@@ -2,99 +2,111 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Chetna Kuthe portfolio</title>
-<meta name="description" content="A personal portfolio website for Chetna Kuthe, a product manager. Visitors see a career roadmap, two hackathon-winning projects, work experience, skills, education and an email contact. Clean, minimal white page with raspberry accents. Also known as an online resume or personal site.">
+<meta name="description" content="Portfolio of Chetna Kuthe, a product manager who also builds: product case studies in health, onboarding and AI, plus experience, skills and contact.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#170d12);--ink:light-dark(#1c1418,#f8eef2);--soft:light-dark(#65565d,#c5b0b9);--tint:light-dark(#fbe8ef,#2d1722);--acc:light-dark(#b3134f,#ff86b0);--on:light-dark(#fff,#24060f);--line:light-dark(#e7dbe0,#46303a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(44px,6vw,84px) max(5vw,18px)}.band>*{max-width:1120px;margin-inline:auto}
-.tint{background:var(--tint)}
-h1,h2,h3,p,ul,dl,dd{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05}h2{font-size:clamp(27px,3.4vw,36px);line-height:1.1;margin-bottom:32px}h3{font-size:22px;line-height:1.25}
+:root{color-scheme:light;--ink:#1c1418;--soft:#65565d;--tint:#fbe8ef;--acc:#b3134f;--line:#e7dbe0}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}.band>*{max-width:1120px;margin-inline:auto}.tint{background:var(--tint)}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px);line-height:1.05}h2{font-size:clamp(26px,3.2vw,34px);line-height:1.12;margin-bottom:28px}h3{font-size:22px;line-height:1.25}
 p,li{max-width:66ch}a{color:var(--acc)}.soft{color:var(--soft)}
 :focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding:10px max(5vw,18px)}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:10px max(5vw,18px)}
 nav a{color:var(--ink);text-decoration:none;line-height:44px;font-size:16px}nav a:hover{color:var(--acc)}nav a:first-child{font-weight:600;margin-right:auto}
-.hero{padding-top:clamp(28px,5vw,64px)}.hero h1{max-width:17ch;margin-inline:0}.in{max-width:1120px;margin:auto}
-.in>p{font-size:19px;margin:20px 0 26px;max-width:56ch}
-.btn{display:inline-block;min-height:48px;padding:11px 22px;border:0;border-radius:8px;background:var(--acc);color:var(--on);font:600 16px/26px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
-.map{position:relative;padding:28px 0 0}
-.yrs{position:absolute;inset:0;pointer-events:none}.yrs i{position:absolute;top:0;bottom:0;border-left:1px solid color-mix(in srgb,var(--acc) 22%,transparent);padding-left:6px;font:500 14px/1 Figtree,sans-serif;color:var(--soft)}
-.row{position:relative;padding-top:20px}.row b,.row span{display:block;line-height:1.3}.row b{font-weight:600}.row span{font-size:15px;color:var(--soft)}
-.bar{height:clamp(30px,4vw,46px);border-radius:6px;background:var(--acc);margin-top:8px}
-.end{text-align:right}
-</style>
-<nav aria-label="Main"><a href="#top">Chetna Kuthe</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<main id="top">
-<section class="band hero"><div class="in">
+.hero{padding-top:clamp(28px,5vw,60px)}.hero h1,.hero p{margin-inline:0}.hero h1{max-width:17ch}.hero p{font-size:19px;margin:20px 0 26px;max-width:56ch}
+.links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.links a:not(.btn){line-height:44px}
+.btn{display:inline-block;min-height:48px;padding:11px 22px;border:0;border-radius:8px;background:var(--acc);color:#fff;font:600 16px/26px Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px 32px}
+.card{display:flex;flex-direction:column;color:inherit;text-decoration:none}.card h3{margin:18px 0 8px}.card:hover h3{color:var(--acc)}
+.card .go{margin-top:auto;padding-top:14px;color:var(--acc);font-weight:600}.meta{font-size:15px;color:var(--soft);margin-top:10px}
+.pic{height:230px;border-radius:12px;background:var(--tint);padding:22px;display:flex;flex-direction:column;justify-content:center;gap:10px;font-size:15px;line-height:1.35}
+.big .pic{height:auto;min-height:250px;padding:clamp(22px,4vw,40px);font-size:17px}
+.say{background:#fff;border-radius:12px;padding:10px 14px;max-width:88%}.say.me{background:var(--acc);color:#fff;align-self:flex-end}
+.src{display:inline-block;margin-top:6px;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:1px 8px;font-size:14px}
+.vs{align-self:center;color:var(--acc);font-weight:600}.pic .say.c{align-self:center;text-align:center}
+.step{height:30px;border-radius:6px;background:#fff}.step.on{background:var(--acc)}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.steps.s3{grid-template-columns:repeat(3,1fr)}
+.more{margin-top:48px;padding-top:32px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 40px}
+.map{position:relative;padding-top:28px}.yrs i{position:absolute;top:0;bottom:0;border-left:1px solid #edc4d3;padding-left:6px;font:500 14px/1 Figtree,sans-serif;color:var(--soft)}
+.row{position:relative;padding-top:20px}.row b,.row span{display:block;line-height:1.3}.row b{font-weight:600}.row span{font-size:15px;color:var(--soft)}.bar{height:clamp(28px,3.4vw,40px);border-radius:6px;background:var(--acc);margin-top:8px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:18px 48px;padding-top:34px;margin-top:38px;border-top:1px solid #edc4d3}.job h3+p{margin-top:8px}.used{font-size:15px;margin-top:14px}.sum{font-size:19px;line-height:1.45;font-weight:500}@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr)}}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0}.nums dt,.num{font-size:clamp(34px,6vw,58px);font-weight:600;line-height:1;letter-spacing:-.04em;color:var(--acc)}.nums dd{margin-top:8px;line-height:1.35}
+ul,ol{padding-left:22px}li+li{margin-top:10px}li::marker{color:var(--acc)}.job ul{margin-top:14px}.sk h3{margin-bottom:10px;font-size:19px}
+.case>div>p+p{margin-top:14px}.back{display:inline-block;line-height:44px;margin-bottom:14px}.case h2{margin:48px 0 16px}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px 32px;margin:30px 0}.facts dt{font-size:15px;color:var(--soft)}.facts dd{font-weight:500}
+.lede{font-size:20px;margin-top:16px}.cut{background:var(--tint);border-radius:12px;padding:24px;margin-top:22px}figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+footer{background:var(--acc);color:#fff}footer h2{margin-bottom:12px}footer a{color:#fff}footer .mail{font-size:clamp(21px,3.4vw,32px);font-weight:600;overflow-wrap:anywhere}footer .btn{background:#fff;color:var(--acc)}footer :focus-visible{outline-color:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav aria-label="Main"><a href="#top">Chetna Kuthe</a><a href="#cases">Product cases</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main id="top"><div id="home">
+<section class="band hero"><div>
 <h1>Product manager who has also shipped the code</h1>
 <p>I'm Chetna Kuthe. I began as a Flutter developer, moved into product management, and then studied Information Systems at Stevens Institute of Technology. I work best where user needs, data and engineering meet.</p>
-<a class="btn" href="#projects">See my projects</a>
+<div class="links"><a class="btn" href="#cases">See my product cases</a><a href="mailto:ckuthe@stevens.edu">ckuthe@stevens.edu</a><a href="https://github.com/ckuthe0203">GitHub</a></div>
 </div></section>
-<section class="band tint" aria-label="Career roadmap" style="padding-block:clamp(28px,4vw,48px)"><div class="map">
-<div class="yrs" aria-hidden="true"><i style="left:12.7%">2023</i><i style="left:34.5%">2024</i><i style="left:56.4%">2025</i><i style="left:78.2%">2026</i></div>
-<div class="row"><b>Flutter Developer</b><span>Ahmysoft, Jun to Nov 2022</span><div class="bar" style="width:10.9%"></div></div>
-<div class="row" style="margin-left:10.9%"><b>Associate Product Manager</b><span>YHWORKS, Dec 2022 to Nov 2024</span><div class="bar" style="width:49%"></div></div>
-<div class="row end"><b>Research Fellow</b><span>Stevens School of Business, May 2025 to present</span><div class="bar" style="margin-left:63.6%"></div></div>
-</div></section>
-
-<style>
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:44px 56px}
-.win{font-size:clamp(34px,4.4vw,48px);font-weight:600;line-height:1.05;letter-spacing:-.03em;color:var(--acc);margin-bottom:6px}
-article p+p,article h3+p{margin-top:12px}.wide{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
-</style>
-<section class="band" id="projects"><h2>Projects</h2><div>
-<div class="two">
-<article><p class="win">1st place</p><p class="soft">Rutgers Health Hack 2025, RWJUH "Building on Spezi" track</p><h3 style="margin-top:22px">Hospitalist Companion</h3>
-<p>Physicians lose time hunting for workflows, contacts and clinical guidelines. This iOS app puts them in one place and answers questions in context.</p>
-<p>We built it with SwiftUI and Stanford's Spezi framework, using a GPT-4 retrieval pipeline on AWS Bedrock and a Firebase backend.</p></article>
-<article><p class="win">3rd place</p><p class="soft">Stevens Hack The Clock, team of 3</p><h3 style="margin-top:22px">News Misinformation Detection</h3>
-<p>False claims often show up as contradictions between articles. Our Python system finds them by reasoning over a knowledge graph.</p>
-<p>It combines large language models with graph neural networks.</p></article>
+<section class="band" id="cases" style="padding-top:0"><h2>Product cases</h2><div>
+<div class="cards">
+<a class="card" href="#hospitalist-companion"><div class="pic"><div class="say me">Who is on call for cardiology?</div><div class="say">Answer, with the document it came from.<br><span class="src">Source: on-call list</span></div></div><h3>How can physicians find hospital information they trust, mid-round?</h3><p>Hospitalist Companion, an iOS app for hospital teams.</p><p class="meta">1st place, Rutgers Health Hack 2025<br>Clinician research, scoping, role design, SwiftUI</p><span class="go">Read the case</span></a>
+<a class="card" href="#onboarding"><div class="pic"><b>Before</b><div class="steps"><i class="step"></i><i class="step"></i><i class="step"></i><i class="step"></i><i class="step"></i></div><b style="margin-top:10px">After</b><div class="steps s3"><i class="step on"></i><i class="step on"></i><i class="step on"></i></div></div><h3>Why were new users leaving, and how did we keep them?</h3><p>An onboarding redesign at YHWORKS.</p><p class="meta">15% more engagement<br>User interviews, empathy mapping, usability testing</p><span class="go">Read the case</span></a>
+<a class="card" href="#news-misinformation"><div class="pic"><div class="say c">"Zero cases reported yesterday"</div><div class="vs">contradicts</div><div class="say c">"A rise in cases that same day"</div></div><h3>Can contradictions between facts reveal false news?</h3><p>News Misinformation Detection, a Python AI system.</p><p class="meta">3rd place, Stevens Hack The Clock<br>LLMs, knowledge graphs, graph neural networks</p><span class="go">Read the case</span></a>
 </div>
-<article class="wide two"><div><h3>Smart Healthcare</h3><p class="soft">Final year engineering project</p></div>
-<div><p>A web app where patients enter symptoms and get an instant disease prediction. Behind it, a Random Forest model in Python analyzes symptoms and MRI scans, improving prediction accuracy by 20%.</p></div></article>
+<div class="more"><div><h3>Smart Healthcare</h3><p class="soft">Final year engineering project</p></div><p>A web app where patients enter symptoms and get an instant disease prediction, using a Random Forest model in Python. It improved prediction accuracy by 20%.</p></div>
 </div></section>
-
-<style>
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:26px 0}.nums dt{font-size:clamp(34px,6vw,60px);font-weight:600;line-height:1;letter-spacing:-.04em;color:var(--acc)}.nums dd{margin-top:8px;line-height:1.35}
-.job{padding-top:32px;margin-top:36px;border-top:1px solid color-mix(in srgb,var(--acc) 25%,transparent)}.job:first-child{margin:0;padding:0;border:0}
-ul{padding-left:20px}li+li{margin-top:8px}li::marker{color:var(--acc)}.job ul{margin-top:16px}
-</style>
 <section class="band tint" id="experience"><h2>Experience</h2><div>
-<div class="job"><h3>Associate Product Manager, YHWORKS</h3><p class="soft">India, Dec 2022 to Nov 2024</p>
-<dl class="nums"><div><dt>20%</dt><dd>higher user satisfaction</dd></div><div><dt>15%</dt><dd>more user engagement</dd></div><div><dt>10%</dt><dd>faster feature delivery</dd></div></dl>
-<ul><li>Ran user interviews and empathy mapping, then designed features around the pain points they revealed.</li>
-<li>Launched a key feature with engineering, design and marketing that fixed a major usability issue.</li>
-<li>Used stakeholder workshops to turn unclear client requests into a structured roadmap.</li>
-<li>Set priorities from customer surveys, usage data, pricing trends and market research.</li></ul></div>
-<div class="job"><h3>Summer Research Fellow, Stevens School of Business</h3><p class="soft">Hoboken, NJ, May 2025 to present</p>
-<ul><li>Build Python data pipelines and apply machine learning to uncover patterns in transaction data.</li><li>Research decentralized finance (DeFi) data and the bottlenecks that slow its processing.</li></ul></div>
-<div class="job"><h3>Flutter Developer, Ahmysoft</h3><p class="soft">India, Jun to Nov 2022</p>
-<ul><li>Delivered two cross-platform apps to the App Store and Google Play using Flutter and GetX.</li></ul></div>
+<div class="map"><div class="yrs" aria-hidden="true"><i style="left:12.7%">2023</i><i style="left:34.5%">2024</i><i style="left:56.4%">2025</i><i style="left:78.2%">2026</i></div>
+<div class="row"><b>Flutter Developer</b><span>Ahmysoft</span><div class="bar" style="width:10.9%"></div></div>
+<div class="row" style="margin-left:10.9%"><b>Associate Product Manager</b><span>YHWORKS</span><div class="bar" style="width:49%"></div></div>
+<div class="row" style="text-align:right"><b>Research Fellow</b><span>Stevens School of Business</span><div class="bar" style="margin-left:63.6%"></div></div></div>
+<div class="job"><div><h3>Summer Research Fellow</h3><p><b>Stevens School of Business</b></p><p class="soft">Hoboken, NJ<br>May 2025 to present</p><p class="used">Python, machine learning, data pipelines</p></div><div><p class="sum">Turning raw transaction data into findings a research team can use.</p><ul><li>Build Python data pipelines that collect, clean and analyze transaction data.</li><li>Apply machine learning to uncover patterns and support faster team decisions.</li><li>Research decentralized finance (DeFi) protocols and the bottlenecks that slow blockchain data processing.</li></ul></div></div>
+<div class="job"><div><h3>Associate Product Manager</h3><p><b>YHWORKS</b></p><p class="soft">India<br>Dec 2022 to Nov 2024</p><p class="used">Roadmapping, user research, A/B testing, JIRA</p></div><div><p class="sum">Took features from user research to launch, working between clients, engineering, design and QA.</p><dl class="nums"><div><dt>20%</dt><dd>higher user satisfaction</dd></div><div><dt>15%</dt><dd>more user engagement</dd></div><div><dt>10%</dt><dd>faster feature delivery</dd></div></dl><ul><li>Ran user interviews and empathy mapping, then designed features around the pain points they revealed.</li><li>Redesigned onboarding with engineering, design and marketing. <a href="#onboarding">Read the case</a></li><li>Used stakeholder workshops to turn unclear client requests into a structured roadmap.</li><li>Set priorities from customer surveys, usage data, pricing trends and market research.</li><li>Coordinated A/B testing, usability testing and user acceptance testing before launch.</li></ul></div></div>
+<div class="job"><div><h3>Flutter Developer</h3><p><b>Ahmysoft</b></p><p class="soft">India<br>Jun to Nov 2022</p><p class="used">Flutter, GetX, Git, Flutter Driver</p></div><div><p class="sum">Built and released mobile apps, which is why I can talk with engineers in detail.</p><ul><li>Delivered two cross-platform apps to the App Store and Google Play.</li><li>Built reusable interface components to speed up development.</li><li>Set up automated interface tests with Flutter Driver.</li></ul></div></div>
 </div></section>
+<section class="band" id="skills"><h2>Skills, tools and education</h2><div class="cards sk">
+<div><h3>Product skills</h3><p>Strategy and roadmapping, user research, prioritization (RICE, MoSCoW), A/B testing, KPI tracking, stakeholder management, agile delivery</p></div>
+<div><h3>Tools</h3><p>JIRA, Mixpanel, Tableau, Power BI, Git, Firebase, AWS Bedrock</p></div>
+<div><h3>Technical</h3><p>Python, SQL, JavaScript, Node.js, Flutter, React Native, machine learning, LLMs, retrieval-augmented generation</p></div>
+</div><div class="more"><h3>Education</h3><div><p><b>MS in Information Systems</b><br>Stevens Institute of Technology, December 2026</p><p style="margin-top:14px"><b>BE in Information Technology</b><br>Shah and Anchor Kutchhi Engineering College, Mumbai, May 2022</p></div></div></section>
+</div>
 
-<style>.sk h3{margin-bottom:10px;font-size:19px}</style>
-<section class="band" id="skills"><h2>Skills and education</h2><div class="two sk">
-<div><h3>Product</h3><p>Product strategy and roadmapping, user research, prioritization (RICE, MoSCoW), A/B testing, KPI tracking, stakeholder management, agile delivery</p></div>
-<div><h3>Data and AI</h3><p>Python, SQL, Tableau, Power BI, Mixpanel, machine learning, LLMs, retrieval-augmented generation, prompt engineering</p></div>
-<div><h3>Engineering</h3><p>Flutter, React Native, JavaScript, Node.js, Firebase, AWS Bedrock, Git, CI/CD, JIRA</p></div>
-<div><h3>Education</h3><p>MS in Information Systems, Stevens Institute of Technology, December 2026</p><p style="margin-top:8px">BE in Information Technology, Shah and Anchor Kutchhi Engineering College, Mumbai, May 2022</p></div>
-</div></section>
+<article class="band case" id="hospitalist-companion"><div><a class="back" href="#cases">Back to all cases</a>
+<h1>Hospitalist Companion</h1><p class="lede">How can physicians find hospital information they trust, mid-round?</p>
+<dl class="facts"><div><dt>Result</dt><dd>1st place, Rutgers Health Hack 2025</dd></div><div><dt>My role</dt><dd>Product and SwiftUI frontend</dd></div><div><dt>Type</dt><dd>Team hackathon project, October 2025</dd></div><div><dt>Built with</dt><dd>SwiftUI, Stanford Spezi, AWS Bedrock, GPT-4, Firebase</dd></div></dl>
+<figure class="big"><div class="pic"><div class="say me">Who is on call for cardiology?</div><div class="say">Answer, with the document it came from.<br><span class="src">Source: on-call list</span></div></div><figcaption>Illustration of the answer format: every answer shows its source.</figcaption></figure>
+<h2>The problem</h2><p>Hospital physicians lose time mid-round on things that aren't clinical knowledge: which protocol applies, who is on call, where a document lives. The information exists, but it's scattered across binders, intranets and other people's memory.</p>
+<h2>What I did</h2><ul><li><b>Clinician research.</b> I learned what physicians actually chase down mid-shift. That set the content of the knowledge base and the order of the screens.</li><li><b>Three roles.</b> I defined what doctors, residents and administrators could each see, which shaped sign-in and the data structure.</li><li><b>Frontend.</b> I built onboarding, role selection, the dashboard, chat, document upload, and the protocol and contact screens.</li></ul>
+<div class="cut"><h3>The hardest decision: what not to answer</h3><p style="margin-top:10px">We could have built an app that answers any medical question. I narrowed it to hospital workflow and protocols, because that's where we could be reliable enough for a physician to trust. Every answer comes with its source, so the app shows its working.</p></div>
+<h2>What happened</h2><p>We won 1st place in the RWJUH "Building on Spezi" track. It's hackathon-stage software, not a clinical product, and we used no real patient data.</p>
+<h2>What I learned</h2><p>A plausible answer and a correct one are different things. A physician who gets burned once stops opening the app, so for expert users, trust matters more than polish.</p>
+<p style="margin-top:28px"><a href="https://github.com/ckuthe0203/Companion">View the code on GitHub</a></p></div></article>
+
+<article class="band case" id="onboarding"><div><a class="back" href="#cases">Back to all cases</a>
+<h1>Fixing onboarding at YHWORKS</h1><p class="lede">Why were new users leaving, and how did we keep them?</p>
+<dl class="facts"><div><dt>Result</dt><dd>15% more engagement</dd></div><div><dt>My role</dt><dd>Associate Product Manager</dd></div><div><dt>Worked with</dt><dd>Engineering, design and marketing</dd></div><div><dt>Methods</dt><dd>User interviews, empathy mapping, usability testing</dd></div></dl>
+<figure class="big"><div class="pic"><b>Before</b><div class="steps"><i class="step"></i><i class="step"></i><i class="step"></i><i class="step"></i><i class="step"></i></div><b style="margin-top:10px">After</b><div class="steps s3"><i class="step on"></i><i class="step on"></i><i class="step on"></i></div></div><figcaption>Illustration of the idea, not the actual screens: a shorter, clearer start.</figcaption></figure>
+<h2>The problem</h2><p>New users signed up for the app and then left. The product had plenty to offer, but many people never got far enough to see it.</p>
+<h2>What I did</h2><ol><li><b>Asked users.</b> I talked with them informally and used empathy mapping to understand what newcomers needed.</li><li><b>Found the cause.</b> The onboarding was confusing, so people gave up early.</li><li><b>Redesigned it with the team.</b> I worked with engineering, design and marketing to make the first steps simpler.</li></ol>
+<h2>What happened</h2><p class="num">15%</p><p>increase in user engagement after the redesign.</p>
+<h2>What I learned</h2><p>The most valuable work isn't always a new feature. Sometimes it's finding what blocks people and removing it.</p></div></article>
+
+<article class="band case" id="news-misinformation"><div><a class="back" href="#cases">Back to all cases</a>
+<h1>News Misinformation Detection</h1><p class="lede">Can contradictions between facts reveal false news?</p>
+<dl class="facts"><div><dt>Result</dt><dd>3rd place, Stevens Hack The Clock</dd></div><div><dt>Team</dt><dd>3 people</dd></div><div><dt>Type</dt><dd>Hackathon project</dd></div><div><dt>Built with</dt><dd>Python, OpenAI, NetworkX, PyTorch</dd></div></dl>
+<figure class="big"><div class="pic"><div class="say c">"Zero cases reported yesterday"</div><div class="vs">contradicts</div><div class="say c">"A rise in cases that same day"</div></div><figcaption>Example: two claims about the same day that cannot both be true.</figcaption></figure>
+<h2>The problem</h2><p>A false story can sound convincing. But its facts often clash with each other, and readers rarely have time to compare every claim.</p>
+<h2>How it works</h2><ol><li><b>Extract.</b> A language model pulls out people, events and dates from an article.</li><li><b>Connect.</b> The facts become a knowledge graph that also tracks time.</li><li><b>Check.</b> Logic rules and a graph neural network look for facts that contradict each other.</li><li><b>Explain.</b> The system writes a corrected version and says what was wrong.</li></ol>
+<div class="cut"><h3>Why combine AI with rules</h3><p style="margin-top:10px">Language models read well but can't always show why they reached a conclusion. Clear logic rules on top mean each flagged contradiction can be explained.</p></div>
+<h2>What happened</h2><p>We placed 3rd at Stevens Hack The Clock with a working demo.</p>
+<p style="margin-top:28px"><a href="https://github.com/ckuthe0203/News_Misinformation_detection">View the code on GitHub</a></p></div></article>
 </main>
-
-<style>
-footer{background:var(--acc);color:var(--on)}footer h2{margin-bottom:12px}footer a{color:inherit;font-size:clamp(21px,3.4vw,32px);font-weight:600;overflow-wrap:anywhere}
-footer .btn{background:var(--on);color:var(--acc);margin-top:22px}footer :focus-visible{outline-color:currentColor}
-</style>
-<footer class="band" id="contact"><div><h2>Let's talk</h2><p style="margin-bottom:20px">Hiring for a product role, or want to hear more about a project? Email me.</p>
-<a href="mailto:ckuthe@stevens.edu">ckuthe@stevens.edu</a><br><button class="btn" id="copy" type="button" aria-live="polite">Copy email</button></div></footer>
+<footer class="band" id="contact"><div><h2>Let's talk</h2><p style="margin-bottom:20px">Hiring for a product role, or want to hear more about a case? Email me.</p>
+<a class="mail" href="mailto:ckuthe@stevens.edu">ckuthe@stevens.edu</a><div class="links" style="margin-top:22px"><button class="btn" id="copy" type="button" aria-live="polite">Copy email</button><a href="https://github.com/ckuthe0203">GitHub</a></div></div></footer>
 <script>
-{const b=document.getElementById('copy');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ckuthe@stevens.edu');b.textContent='Copied'}catch{b.textContent='Select the address above to copy'}setTimeout(()=>b.textContent='Copy email',2500)})}
+{const home=document.getElementById('home'),cases=[...document.querySelectorAll('.case')],b=document.getElementById('copy');
+const route=()=>{const t=document.getElementById(location.hash.slice(1)),open=cases.includes(t);
+if(t&&t.id==='contact')return t.scrollIntoView();
+home.hidden=open;cases.forEach(c=>c.hidden=c!==t);
+if(open)scrollTo({top:0,behavior:'instant'});else if(t)t.scrollIntoView()};
+cases.forEach(c=>c.hidden=true);addEventListener('hashchange',route);if(location.hash)route();
+b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ckuthe@stevens.edu');b.textContent='Copied'}catch{b.textContent='Select the address above to copy'}setTimeout(()=>b.textContent='Copy email',2500)})}
 </script>
 </body></html>
